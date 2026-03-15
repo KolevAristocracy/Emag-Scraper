@@ -1,0 +1,23 @@
+# Python virtual environment
+.venv/
+.env/
+env/
+venv/
+
+# Sensitive files
+*.key
+*.env
+*.db
+emag_scraping.db
+
+duplicate_removal_command
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# Docker
+docker-compose.yml
+
+# Logs
+logs/
